@@ -1,0 +1,590 @@
+/* worst phone number input - built on the wa14 design system */
+
+:root {
+  /* colors */
+  --pink: #FF4FB8;
+  --blue: #3FD0FF;
+  --lime: #B8FF4F;
+  --lavender: #F3EEFF;
+  --dark-pink: #C2006E;
+  --ink: #1B1035;
+  --grape: #5B2A9E;
+  --white: #FFFFFF;
+
+  /* fonts */
+  --heading-font: "Orbitron", sans-serif;
+  --body-font: "Space Mono", monospace;
+
+  /* font sizes (1.25 scale) */
+  --h1: 1.953rem;
+  --h2: 1.563rem;
+  --h3: 1.25rem;
+  --body: 1rem;
+  --small: 0.8rem;
+
+  /* spacing */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+
+  /* shared bits */
+  --border: 3px solid var(--ink);
+  --shadow: 6px 6px 0 var(--ink);
+  --popup-width: 270px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--body-font);
+  font-size: var(--body);
+  line-height: 1.5;
+  color: var(--ink);
+  background-color: var(--lavender);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading-font);
+  color: var(--grape);
+  line-height: 1.2;
+  margin: 0 0 var(--space-1);
+}
+
+h1 { font-size: var(--h1); }
+h2 { font-size: var(--h2); }
+h3 { font-size: var(--h3); }
+
+p {
+  margin: 0 0 var(--space-1);
+}
+
+.small {
+  font-size: var(--small);
+}
+
+/* hides things until js shows them */
+.hidden {
+  display: none !important;
+}
+
+/* screen reader only text */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+/* ===== header ===== */
+.site-header {
+  background-color: var(--ink);
+  border-bottom: 4px solid var(--pink);
+  text-align: center;
+  padding: var(--space-4) var(--space-2);
+}
+
+.site-header h1 {
+  color: var(--lime);
+  margin: 0 0 var(--space-1);
+}
+
+.tagline {
+  color: var(--blue);
+}
+
+.counter {
+  display: inline-block;
+  margin: 0;
+  padding: 2px var(--space-1);
+  font-size: var(--small);
+  color: var(--lime);
+  border: 2px dashed var(--lime);
+}
+
+/* ===== desktop (holds everything) ===== */
+.desktop {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: var(--space-3) var(--space-3) 0;
+  overflow: hidden;
+  background-color: var(--lavender);
+  /* frutiger aero bubbles */
+  background-image:
+    radial-gradient(circle at 85% 20%, rgba(63, 208, 255, 0.35), transparent 30%),
+    radial-gradient(circle at 15% 80%, rgba(184, 255, 79, 0.35), transparent 30%),
+    linear-gradient(var(--lavender), var(--white));
+}
+
+/* ===== instructions box ===== */
+.instructions {
+  max-width: 520px;
+  background-color: var(--white);
+  border: var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.instructions h2 {
+  margin: 0;
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--h3);
+  color: var(--lime);
+  background-color: var(--ink);
+}
+
+.instructions-content {
+  padding: var(--space-2) var(--space-3);
+}
+
+.instructions ol {
+  margin: 0 0 var(--space-1);
+  padding-left: var(--space-3);
+}
+
+/* ===== links ===== */
+a {
+  color: var(--dark-pink);
+}
+
+a:visited {
+  color: var(--grape);
+}
+
+a:hover {
+  color: var(--ink);
+  background-color: var(--lime);
+  text-decoration-style: wavy;
+}
+
+/* ===== buttons ===== */
+.btn {
+  font-family: var(--heading-font);
+  font-weight: bold;
+  font-size: var(--body);
+  color: var(--ink);
+  background-color: var(--pink);
+  background-image: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0));
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  box-shadow: 3px 3px 0 var(--ink);
+  padding: var(--space-1) var(--space-2);
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: var(--blue);
+}
+
+.btn:active {
+  transform: translate(3px, 3px);
+  box-shadow: none;
+}
+
+.btn:focus-visible,
+a:focus-visible,
+.start-btn:focus-visible {
+  outline: 3px dashed var(--ink);
+  outline-offset: 2px;
+}
+
+.btn.plain {
+  background-color: var(--white);
+}
+
+.btn:disabled {
+  background-color: var(--lavender);
+  background-image: none;
+  border-style: dashed;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+/* ===== inputs ===== */
+label {
+  display: block;
+  font-size: var(--small);
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  min-width: 0;
+  padding: 4px var(--space-1);
+  font-family: var(--body-font);
+  font-size: var(--body);
+  color: var(--ink);
+  background-color: var(--white);
+  border: 2px solid var(--grape);
+}
+
+input:focus {
+  outline: 3px solid var(--dark-pink);
+}
+
+/* ===== pop-ups (xp windows) ===== */
+.popup {
+  position: absolute;
+  z-index: 10;
+  width: var(--popup-width);
+  max-width: calc(100% - 16px);
+  background-color: var(--lavender);
+  border: var(--border);
+  border-radius: 8px 8px 0 0;
+  box-shadow: var(--shadow);
+}
+
+/* title bar */
+.popup-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 4px 4px 4px var(--space-1);
+  font-family: var(--heading-font);
+  font-size: var(--small);
+  font-weight: bold;
+  color: var(--white);
+  background-color: var(--ink);
+  background-image: linear-gradient(var(--grape), var(--ink));
+}
+
+/* x button */
+.popup-close {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  font-weight: bold;
+  color: var(--white);
+  background-color: var(--dark-pink);
+  border: 1px solid var(--white);
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.popup-close:hover {
+  background-color: var(--ink);
+}
+
+.popup-close:focus-visible {
+  outline: 3px dashed var(--lime);
+}
+
+.popup-body {
+  padding: var(--space-2);
+}
+
+.popup-title {
+  font-size: var(--h3);
+}
+
+/* input + checkmark side by side */
+.popup-form {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-top: 4px;
+}
+
+/* ===== fake ad styles ===== */
+.ad-title {
+  font-size: var(--h2);
+  color: var(--ink);
+  margin-top: var(--space-1);
+}
+
+.popup-fake p {
+  font-size: var(--small);
+}
+
+/* little badges */
+.badge {
+  display: inline-block;
+  padding: 0 var(--space-1);
+  font-size: var(--small);
+  font-weight: bold;
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  transform: rotate(-4deg);
+}
+
+.badge-verified {
+  background-color: var(--lime);
+}
+
+.badge-limited {
+  background-color: var(--pink);
+}
+
+/* fake 1: iphone */
+#fake-popup-1 .popup-body {
+  background-color: var(--blue);
+  background-image: linear-gradient(var(--white), var(--blue));
+}
+
+/* fake 2: free money */
+#fake-popup-2 .popup-body {
+  background-color: var(--lime);
+}
+
+.flip {
+  display: inline-block;
+  transform: rotate(180deg);
+}
+
+/* fake 3: bail bonds (dark ad) */
+#fake-popup-3 .popup-body {
+  background-color: var(--ink);
+  color: var(--blue);
+}
+
+#fake-popup-3 .ad-title {
+  color: var(--lime);
+}
+
+/* fake 4: law firm */
+#fake-popup-4 .popup-body {
+  background-color: var(--white);
+}
+
+#fake-popup-4 .ad-title {
+  color: var(--grape);
+}
+
+/* fake 5: newsletter */
+#fake-popup-5 .popup-body {
+  background-color: var(--pink);
+}
+
+/* fake 6: round bubble */
+.popup-bubble {
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  overflow: hidden;
+  text-align: center;
+  background-color: var(--lime);
+  background-image: radial-gradient(circle at 35% 30%, var(--white), var(--lime) 45%, var(--blue));
+}
+
+.popup-bubble .popup-bar {
+  justify-content: center;
+  padding-top: var(--space-1);
+  background: none;
+}
+
+.popup-bubble .popup-body {
+  padding: 0 var(--space-3);
+}
+
+.popup-bubble .ad-title {
+  font-size: var(--h3);
+  margin-bottom: 4px;
+}
+
+/* ===== pop-up positions (big screens) ===== */
+#real-popup-1 { top: 300px; left: 3%; }
+#fake-popup-1 { top: 270px; left: 20%; }
+#fake-popup-2 { top: 420px; left: 12%; }
+#real-popup-2 { top: 330px; left: 38%; }
+#fake-popup-3 { top: 250px; right: 4%; }
+#real-popup-3 { top: 470px; right: 26%; }
+#fake-popup-4 { top: 420px; right: 8%; }
+#fake-popup-5 { top: 520px; left: 34%; }
+#fake-popup-6 { top: 560px; left: 2%; }
+
+/* ===== submit + cookie banner (bottom right) ===== */
+.submit-btn {
+  position: absolute;
+  right: var(--space-4);
+  bottom: 80px;
+}
+
+.cookie-banner {
+  position: absolute;
+  z-index: 50;
+  right: var(--space-2);
+  bottom: 64px;
+  width: 250px;
+  padding: var(--space-2);
+  background-color: var(--white);
+  border: var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.cookie-banner h2 {
+  font-size: var(--h3);
+}
+
+.cookie-buttons {
+  display: flex;
+  gap: var(--space-1);
+}
+
+/* ===== thank you alert ===== */
+.alert-box {
+  position: absolute;
+  z-index: 100;
+  top: 200px;
+  left: 50%;
+  width: 340px;
+  max-width: calc(100% - 16px);
+  transform: translateX(-50%);
+  text-align: center;
+  background-color: var(--lavender);
+  border: var(--border);
+  border-radius: 8px 8px 0 0;
+  box-shadow: var(--shadow);
+}
+
+/* ===== xp taskbar ===== */
+.taskbar {
+  position: sticky;
+  z-index: 40;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: auto calc(var(--space-3) * -1) 0;
+  padding: 4px var(--space-1);
+  background-color: var(--ink);
+  background-image: linear-gradient(var(--grape), var(--ink));
+  border-top: 3px solid var(--blue);
+}
+
+.start-btn {
+  padding: 4px var(--space-2);
+  font-family: var(--heading-font);
+  font-size: var(--body);
+  font-weight: bold;
+  font-style: italic;
+  color: var(--ink);
+  background-color: var(--lime);
+  background-image: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0));
+  border: 2px solid var(--ink);
+  border-radius: 0 16px 16px 0;
+  cursor: pointer;
+}
+
+/* ()-___-____ number display */
+.number-display {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: bold;
+  color: var(--lime);
+}
+
+.display-box {
+  padding: 2px 6px;
+  color: var(--ink);
+  background-color: var(--white);
+  border: 2px solid var(--ink);
+  letter-spacing: 2px;
+}
+
+.clock {
+  margin: 0 0 0 auto;
+  font-size: var(--small);
+  color: var(--blue);
+}
+
+/* ===== tiny footer ===== */
+.site-footer {
+  padding: 4px var(--space-1);
+  text-align: center;
+  font-size: var(--small);
+  color: var(--blue);
+  background-color: var(--ink);
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* ===== short screens ===== */
+@media (max-height: 860px) {
+  .desktop {
+    min-height: 860px;
+  }
+}
+
+/* ===== phones ===== */
+@media (max-width: 700px) {
+  :root {
+    --popup-width: 250px;
+  }
+
+  h1 {
+    font-size: var(--h2);
+  }
+
+  .desktop {
+    min-height: 1250px;
+    padding: var(--space-2) var(--space-2) 0;
+  }
+
+  .instructions-content {
+    padding: var(--space-2);
+  }
+
+  /* stack pop-ups down the screen, left and right */
+  #real-popup-1 { top: 380px; left: 8px; }
+  #fake-popup-1 { top: 430px; left: auto; right: 8px; }
+  #fake-popup-2 { top: 490px; left: 8px; }
+  #real-popup-2 { top: 550px; left: auto; right: 8px; }
+  #fake-popup-3 { top: 610px; right: auto; left: 8px; }
+  #fake-popup-4 { top: 670px; right: 8px; }
+  #real-popup-3 { top: 730px; right: auto; left: 8px; }
+  #fake-popup-5 { top: 790px; left: auto; right: 8px; }
+  #fake-popup-6 { top: 850px; left: 16px; }
+
+  .popup-bubble {
+    width: 210px;
+    height: 210px;
+  }
+
+  .cookie-banner {
+    right: var(--space-1);
+    width: 220px;
+  }
+
+  .taskbar {
+    gap: var(--space-1);
+    margin: auto calc(var(--space-2) * -1) 0;
+  }
+
+  .start-btn {
+    padding: 4px var(--space-1);
+  }
+
+  .display-box {
+    padding: 2px;
+    letter-spacing: 1px;
+  }
+
+  .clock {
+    display: none;
+  }
+}
+
+/* calm things down for people who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  .btn:active {
+    transform: none;
+  }
+}

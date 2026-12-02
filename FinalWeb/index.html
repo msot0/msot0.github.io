@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Worst Phone Number Input</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- dark header -->
+  <header class="site-header">
+    <h1>Phone Number Input!1!!1!</h1>
+    <p class="tagline">&#9733; the #1 place to type ur phone number on the World Wide Web &#9733;</p>
+    <p class="counter">You are visitor #000417</p>
+  </header>
+
+  <!-- full-screen "desktop" that holds all the pop-ups -->
+  <main id="desktop" class="desktop">
+
+    <!-- instructions -->
+    <section class="instructions" aria-labelledby="instructions-title">
+      <h2 id="instructions-title">Instructions</h2>
+      <div class="instructions-content">
+        <ol>
+          <li>Find the 3 <b>real</b> pop-ups titled &quot;Phone Num.&quot;</li>
+          <li>Type your number in them: 3, 3, then 4 digits.</li>
+          <li>Ignore the ads (they lie).</li>
+          <li>Check the taskbar, then submit!</li>
+        </ol>
+        <p class="small">Problems? Email the <a href="mailto:webmaster@example.com">webmaster</a>.</p>
+      </div>
+    </section>
+
+    <!-- ===== real pop-ups ===== -->
+    <section id="real-popup-1" class="popup popup-real hidden" aria-labelledby="real-title-1">
+      <div class="popup-bar">
+        <span>Part 1 of 3</span>
+        <button type="button" class="popup-close" aria-label="Close">x</button>
+      </div>
+      <div class="popup-body">
+        <h2 id="real-title-1" class="popup-title">Phone Num.</h2>
+        <label for="real-input-1">First 3 digits</label>
+        <div class="popup-form">
+          <input type="text" id="real-input-1" inputmode="numeric" maxlength="3" autocomplete="off">
+          <button type="button" id="real-btn-1" class="btn" aria-label="Submit">&#10004;</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="real-popup-2" class="popup popup-real hidden" aria-labelledby="real-title-2">
+      <div class="popup-bar">
+        <span>Part 2 of 3</span>
+        <button type="button" class="popup-close" aria-label="Close">x</button>
+      </div>
+      <div class="popup-body">
+        <h2 id="real-title-2" class="popup-title">Phone Num.</h2>
+        <label for="real-input-2">Next 3 digits</label>
+        <div class="popup-form">
+          <input type="text" id="real-input-2" inputmode="numeric" maxlength="3" autocomplete="off">
+          <button type="button" id="real-btn-2" class="btn" aria-label="Submit">&#10004;</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="real-popup-3" class="popup popup-real hidden" aria-labelledby="real-title-3">
+      <div class="popup-bar">
+        <span>Part 3 of 3</span>
+        <button type="button" class="popup-close" aria-label="Close">x</button>
+      </div>
+      <div class="popup-body">
+        <h2 id="real-title-3" class="popup-title">Phone Num.</h2>
+        <label for="real-input-3">Last 4 digits</label>
+        <div class="popup-form">
+          <input type="text" id="real-input-3" inputmode="numeric" maxlength="4" autocomplete="off">
+          <button type="button" id="real-btn-3" class="btn" aria-label="Submit">&#10004;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== fake pop-ups (ads) ===== -->
+
+    <!-- fake 1: new iphone -->
+    <section id="fake-popup-1" class="popup popup-fake hidden" aria-labelledby="fake-title-1">
+      <div class="popup-bar">
+        <span>WINNER!!!</span>
+        <button type="button" class="popup-close" aria-label="Close">x</button>
+      </div>
+      <div class="popup-body">
+        <span class="badge badge-verified">&#10004; verified</span>
+        <h2 id="fake-title-1" class="ad-title">NEW iPhone</h2>
+        <p>You are the 1,000,000th visitor!! Claim ur prize now.</p>
+        <label for="fake-input-1">Phone # to claim</label>
+        <div class="popup-form">
+          <input type="text" id="fake-input-1" inputmode="numeric" autocomplete="off">
+          <button type="button" id="fake-btn-1" class="btn" aria-label="Submit">&#10004;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- fake 2: free money (headline upside down) -->
+    <section id="fake-popup-2" class="popup popup-fake hidden" aria-labelledby="fake-title-2">
+      <div class="popup-bar">
+        <span>$$$.exe</span>
+        <button type="button" class="popup-close" aria-label="Close">x</button>
+      </div>
+      <div class="popup-body">
+        <span class="badge badge-limited">limited time!</span>
+        <h2 id="fake-title-2" class="ad-title flip">FREE MONEY</h2>
+        <p>No catch!! (there is a catch)</p>
+        <label for="fake-input-2">Phone # for $$$</label>
+        <div class="popup-form">
+          <input type="text" id="fake-input-2" inputmode="numeric" autocomplete="off">
+          <button type="button" id="fake-btn-2" class="btn" aria-label="Submit">&#10004;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- fake 3: bail bonds -->
+    <section id="fake-popup-3" class="popup popup-fake hidden" aria-labelledby="fake-title-3">
+      <div class="popup-bar">
+        <span>Need Help??</span>
+        <button type="button" class="popup-close" aria-label="Close">x</button>
+      </div>
+      <div class="popup-body">
+        <span class="badge badge-verified">&#10004; verified</span>
+        <h2 id="fake-title-3" class="ad-title">BAIL BONDS</h2>
+        <p>Out in 1 hour or ur money back! Open 24/7.</p>
+        <label for="fake-input-3">Your one phone call</label>
+        <div class="popup-form">
+          <input type="text" id="fake-input-3" inputmode="numeric" autocomplete="off">
+          <button type="button" id="fake-btn-3" class="btn" aria-label="Submit">&#10004;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- fake 4: law firm -->
+    <section id="fake-popup-4" class="popup popup-fake hidden" aria-labelledby="fake-title-4">
+      <div class="popup-bar">
+        <span>Injured?</span>
+        <button type="button" class="popup-close" aria-label="Close">x</button>
+      </div>
+      <div class="popup-body">
+        <span class="badge badge-limited">limited time!</span>
+        <h2 id="fake-title-4" class="ad-title"><span aria-hidden="true">&#9878;</span> Law Firm</h2>
+        <p>Dewey, Cheatem &amp; Howe. We get u PAID.</p>
+        <label for="fake-input-4">Phone # for free consult</label>
+        <div class="popup-form">
+          <input type="text" id="fake-input-4" inputmode="numeric" autocomplete="off">
+          <button type="button" id="fake-btn-4" class="btn" aria-label="Submit">&#10004;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- fake 5: newsletter -->
+    <section id="fake-popup-5" class="popup popup-fake hidden" aria-labelledby="fake-title-5">
+      <div class="popup-bar">
+        <span>Don&#39;t go!!</span>
+        <button type="button" class="popup-close" aria-label="Close">x</button>
+      </div>
+      <div class="popup-body">
+        <span class="badge badge-verified">&#10004; verified</span>
+        <h2 id="fake-title-5" class="ad-title">Newsletter</h2>
+        <p>Get my webring updates by text!</p>
+        <label for="fake-input-5">Phone # (no email lol)</label>
+        <div class="popup-form">
+          <input type="text" id="fake-input-5" inputmode="numeric" autocomplete="off">
+          <button type="button" id="fake-btn-5" class="btn" aria-label="Submit">&#10004;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- fake 6: round "click here" bubble -->
+    <section id="fake-popup-6" class="popup popup-fake popup-bubble hidden" aria-labelledby="fake-title-6">
+      <div class="popup-bar">
+        <button type="button" class="popup-close" aria-label="Close">x</button>
+      </div>
+      <div class="popup-body">
+        <span class="badge badge-limited">limited time!</span>
+        <h2 id="fake-title-6" class="ad-title">Click HERE!</h2>
+        <label for="fake-input-6">Phone #</label>
+        <div class="popup-form">
+          <input type="text" id="fake-input-6" inputmode="numeric" autocomplete="off">
+          <button type="button" id="fake-btn-6" class="btn" aria-label="Submit">&#10004;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- submit button (hidden under the cookie banner) -->
+    <button type="button" id="submit-btn" class="btn submit-btn" disabled>Submit #</button>
+
+    <!-- cookie banner -->
+    <section id="cookie-banner" class="cookie-banner" aria-labelledby="cookie-title">
+      <h2 id="cookie-title">Cookies? <span aria-hidden="true">&#127850;</span></h2>
+      <p class="small">This site uses cookies. The internet kind. Sorry.</p>
+      <div class="cookie-buttons">
+        <button type="button" id="cookie-accept" class="btn">YES</button>
+        <button type="button" id="cookie-reject" class="btn plain">NOPE</button>
+      </div>
+    </section>
+
+    <!-- thank you message -->
+    <div id="alert-box" class="alert-box hidden" role="alertdialog" aria-labelledby="alert-title" aria-describedby="alert-message">
+      <div class="popup-bar">
+        <span id="alert-title">Message</span>
+      </div>
+      <div class="popup-body">
+        <p id="alert-message">Thanks for signing up for 1,000,000 emails a day!</p>
+        <button type="button" id="alert-ok" class="btn">OK</button>
+      </div>
+    </div>
+
+    <!-- xp taskbar -->
+    <div class="taskbar">
+      <button type="button" class="start-btn">start</button>
+      <div id="number-display" class="number-display" aria-live="polite">
+        <span class="sr-only">Your number so far:</span>
+        <span aria-hidden="true">(</span><span id="display-part-1" class="display-box">___</span><span aria-hidden="true">)</span>
+        <span aria-hidden="true">-</span>
+        <span id="display-part-2" class="display-box">___</span>
+        <span aria-hidden="true">-</span>
+        <span id="display-part-3" class="display-box">____</span>
+      </div>
+      <p class="clock">11:16 PM</p>
+    </div>
+
+  </main>
+
+  <!-- tiny footer -->
+  <footer class="site-footer">
+    <p>best viewed in netscape navigator 4.0 at 800x600 - last updated 03/14/2001</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WA14 Design System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="wa14.css">
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to My Design System!!</h1>
+    <p>WA14 - early internet/windows xp/frutiger aero</p>
+  </header>
+
+  <main>
+
+    <!-- colors -->
+    <section class="section">
+      <h2>Colors</h2>
+      <div class="section-content">
+
+        <h3>Main Colors</h3>
+        <div class="swatches">
+          <div class="swatch">
+            <div class="color pink">Aa</div>
+            <p><b>Hot Pink</b></p>
+            <p>#FF4FB8</p>
+            <p>buttons</p>
+            <p>w/ ink text: 6.03:1 AA</p>
+          </div>
+          <div class="swatch">
+            <div class="color blue">Aa</div>
+            <p><b>Cyber Blue</b></p>
+            <p>#3FD0FF</p>
+            <p>hover, accents</p>
+            <p>w/ ink text: 9.96:1 AAA</p>
+          </div>
+          <div class="swatch">
+            <div class="color lime">Aa</div>
+            <p><b>Lime</b></p>
+            <p>#B8FF4F</p>
+            <p>highlights</p>
+            <p>w/ ink text: 14.89:1 AAA</p>
+          </div>
+          <div class="swatch">
+            <div class="color lavender">Aa</div>
+            <p><b>Lavender</b></p>
+            <p>#F3EEFF</p>
+            <p>backgrounds</p>
+            <p>w/ ink text: 15.77:1 AAA</p>
+          </div>
+          <div class="swatch">
+            <div class="color dark-pink">Aa</div>
+            <p><b>Dark Pink</b></p>
+            <p>#C2006E</p>
+            <p>links, close buttons</p>
+            <p>w/ white text: 5.97:1 AA</p>
+          </div>
+        </div>
+
+        <h3>Text Colors</h3>
+        <div class="swatches">
+          <div class="swatch">
+            <div class="color ink">Aa</div>
+            <p><b>Ink</b></p>
+            <p>#1B1035</p>
+            <p>text, header</p>
+            <p>on white: 17.92:1 AAA</p>
+          </div>
+          <div class="swatch">
+            <div class="color grape">Aa</div>
+            <p><b>Grape</b></p>
+            <p>#5B2A9E</p>
+            <p>headings, visited links</p>
+            <p>on white: 9.25:1 AAA</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- typography -->
+    <section class="section">
+      <h2>Typography</h2>
+      <div class="section-content">
+        <p class="small">headings: Orbitron / body: Space Mono / 1.25 scale</p>
+        <h1>Heading 1</h1>
+        <h2>Heading 2</h2>
+        <h3>Heading 3</h3>
+        <p>Body text - please enter your phone number to join our mailing list.</p>
+        <p class="small">Small text - *terms and conditions apply.</p>
+      </div>
+    </section>
+
+    <!-- spacing -->
+    <section class="section">
+      <h2>Spacing</h2>
+      <div class="section-content">
+        <div class="space-row"><div class="bar bar-1"></div><p class="small">8px</p></div>
+        <div class="space-row"><div class="bar bar-2"></div><p class="small">16px</p></div>
+        <div class="space-row"><div class="bar bar-3"></div><p class="small">24px</p></div>
+        <div class="space-row"><div class="bar bar-4"></div><p class="small">32px</p></div>
+        <div class="space-row"><div class="bar bar-5"></div><p class="small">48px</p></div>
+      </div>
+    </section>
+
+    <!-- components -->
+    <section class="section">
+      <h2>Components</h2>
+      <div class="section-content">
+
+        <h3>Buttons</h3>
+        <div class="row">
+          <div><button class="btn">Normal</button><p class="small">normal</p></div>
+          <div><button class="btn hover">Hover</button><p class="small">hover</p></div>
+          <div><button class="btn focus">Focus</button><p class="small">focus</p></div>
+          <div><button class="btn pressed">Pressed</button><p class="small">pressed</p></div>
+          <div><button class="btn plain">Plain</button><p class="small">plain</p></div>
+          <div><button class="x-btn" aria-label="Close">x</button><p class="small">close</p></div>
+        </div>
+
+        <h3>Links</h3>
+        <div class="row">
+          <div><a href="#">Normal link</a><p class="small">normal</p></div>
+          <div><a href="#" class="hover">Hover link</a><p class="small">hover</p></div>
+          <div><a href="#" class="visited">Visited link</a><p class="small">visited</p></div>
+        </div>
+
+        <h3>Input</h3>
+        <div class="row">
+          <div>
+            <label for="test-input">Area code</label>
+            <input type="text" id="test-input">
+          </div>
+        </div>
+
+        <h3>Pop-up Window</h3>
+        <div class="window">
+          <div class="window-top">
+            <span>Part 1 of 3</span>
+            <button class="x-btn" aria-label="Close">x</button>
+          </div>
+          <div class="window-content">
+            <h3>Phone Num.</h3>
+            <label for="window-input">Area code</label>
+            <input type="text" id="window-input">
+            <button class="btn" aria-label="Submit">&#10004;</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>best viewed in netscape navigator 4.0 - last updated 03/14/2001</p>
+  </footer>
+
+</body>
+</html>
