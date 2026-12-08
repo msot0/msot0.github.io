@@ -14,6 +14,7 @@
   /* fonts */
   --heading-font: "Orbitron", sans-serif;
   --body-font: "Space Mono", monospace;
+  --taskbar-height: 64px;
 
   /* font sizes (1.25 scale) */
   --h1: 1.953rem;
@@ -49,6 +50,7 @@ body {
   font-size: var(--body);
   line-height: 1.5;
   color: var(--ink);
+  padding-bottom: var(--taskbar-height);
   background-color: var(--lavender);
 }
 
@@ -78,16 +80,6 @@ p {
   display: none !important;
 }
 
-/* screen reader only text */
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-}
-
 /* ===== header ===== */
 .site-header {
   background-color: var(--ink);
@@ -114,129 +106,26 @@ p {
   border: 2px dashed var(--lime);
 }
 
-/* ===== fake browser window ===== */
-.browser {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  border: var(--border);
-  border-bottom: 0;
-  background-color: var(--lavender);
-}
 
-/* old-school 3d bevels */
-.tool,
-.button-88 {
-  border: 2px solid;
-  border-color: var(--white) var(--grape) var(--grape) var(--white);
-}
-
-.address-field,
-.browser-status span,
-.display-box {
-  border: 2px solid;
-  border-color: var(--grape) var(--white) var(--white) var(--grape);
-}
-
-.browser-chrome {
-  font-size: var(--small);
-}
-
-.browser-title {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 4px var(--space-1);
-  font-family: var(--heading-font);
-  font-weight: bold;
-  color: var(--white);
-  background-color: var(--ink);
-  background-image: linear-gradient(90deg, var(--grape), var(--ink));
-}
-
-.browser-title > span:first-child {
-  overflow: hidden;
-  white-space: nowrap;
-  text-overflow: ellipsis;
-}
-
-.window-btns {
-  display: flex;
-  gap: 2px;
-}
-
-.window-btns span {
-  width: 20px;
-  text-align: center;
-  color: var(--ink);
-  background-color: var(--lavender);
-  border: 1px solid var(--white);
-}
-
-.window-btns .window-x {
-  color: var(--white);
-  background-color: var(--dark-pink);
-}
-
-.browser-menu,
-.browser-toolbar,
-.browser-address {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  padding: 4px var(--space-1);
-  border-bottom: 1px solid var(--grape);
-}
-
-.browser-toolbar {
-  gap: 4px;
-}
-
-.tool {
-  padding: 0 var(--space-1);
-  background-color: var(--lavender);
-}
-
-.address-field {
-  flex: 1;
-  min-width: 0;
-  padding: 0 4px;
-  overflow: hidden;
-  white-space: nowrap;
-  text-overflow: ellipsis;
-  background-color: var(--white);
-}
-
-/* status bar at the bottom of the browser */
-.browser-status {
-  display: flex;
-  justify-content: space-between;
-  gap: 4px;
-  padding: 2px;
-  font-size: var(--small);
-  background-color: var(--lavender);
-}
-
-.browser-status span {
-  padding: 0 var(--space-1);
-}
-
-.browser-status span:first-child {
-  flex: 1;
-}
-/* ===== desktop (holds everything) ===== */
+/*  desktop (holds everything)  */
 .desktop {
-  position: relative;
   flex: 1;
-  min-height: 100vh;
-  padding: var(--space-2) var(--space-3) 240px;
-  overflow: hidden;
+  padding: var(--space-4) var(--space-3);
   background-color: var(--lavender);
-  /* tiled background + aero bubbles */
   background-image:
     radial-gradient(circle at 85% 20%, rgba(63, 208, 255, 0.35), transparent 30%),
     radial-gradient(circle at 15% 80%, rgba(184, 255, 79, 0.35), transparent 30%),
     repeating-linear-gradient(45deg, rgba(91, 42, 158, 0.06) 0 10px, transparent 10px 20px);
+}
+
+.welcome {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: var(--space-3);
+  text-align: center;
+  background-color: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow);
 }
 
 /* ===== links ===== */
@@ -279,8 +168,7 @@ a:hover {
 }
 
 .btn:focus-visible,
-a:focus-visible,
-.start-btn:focus-visible {
+a:focus-visible {
   outline: 3px dashed var(--ink);
   outline-offset: 2px;
 }
@@ -321,7 +209,9 @@ input:focus {
 
 /* ===== pop-ups (xp windows) ===== */
 .popup {
-  position: absolute;
+  position: fixed;
+  top:0;
+  left:0;
   z-index: 10;
   width: var(--popup-width);
   max-width: calc(100% - 16px);
@@ -466,6 +356,16 @@ input:focus {
   background-image: radial-gradient(circle at 35% 30%, var(--white), var(--lime) 45%, var(--blue));
 }
 
+/* fakes 7-12 */
+#fake-popup-7 .popup-body { background-color: var(--dark-pink); color: var(--white); }
+#fake-popup-7 .ad-title { color: var(--white); }
+#fake-popup-8 .popup-body { background-color: var(--blue); }
+#fake-popup-9 .popup-body { background-color: var(--grape); color: var(--white); }
+#fake-popup-9 .ad-title { color: var(--lime); }
+#fake-popup-10 .popup-body { background-color: var(--lime); }
+#fake-popup-11 .popup-body { background-color: var(--white); border-top: 3px dashed var(--grape); }
+#fake-popup-12 .popup-body { background-color: var(--pink); }
+
 .popup-bubble .popup-bar {
   justify-content: center;
   padding-top: var(--space-1);
@@ -481,128 +381,116 @@ input:focus {
   margin-bottom: 4px;
 }
 
-/* ===== pop-up positions (big screens) ===== */
-#real-popup-1 { top: 300px; left: 3%; }
-#fake-popup-1 { top: 270px; left: 20%; }
-#fake-popup-2 { top: 420px; left: 12%; }
-#real-popup-2 { top: 330px; left: 38%; }
-#fake-popup-3 { top: 250px; right: 4%; }
-#real-popup-3 { top: 470px; right: 26%; }
-#fake-popup-4 { top: 420px; right: 8%; }
-#fake-popup-5 { top: 520px; left: 34%; }
-#fake-popup-6 { top: 560px; left: 2%; }
-
-/* ===== submit + cookie banner (bottom right) ===== */
-.submit-btn {
-  position: absolute;
-  right: var(--space-4);
-  bottom: var(--space-4);
-}
-
-.cookie-banner {
-  position: absolute;
-  z-index: 50;
-  right: var(--space-2);
-  bottom: var(--space-2);
-  width: 250px;
-  padding: var(--space-2);
-  background-color: var(--white);
-  border: var(--border);
-  border-radius: 8px;
-  box-shadow: var(--shadow);
-}
-
-.cookie-banner h2 {
-  font-size: var(--h3);
-}
-
-.cookie-buttons {
-  display: flex;
-  gap: var(--space-1);
-}
-
-/* ===== thank you alert ===== */
-.alert-box {
-  position: absolute;
-  z-index: 100;
-  top: 200px;
+/*  modals=intro, help, confirm, done, messages */
+/* above every pop-up, but still below the taskbar */
+.modal {
+  position: fixed;
+  z-index: 500;
+  top: 40%;
   left: 50%;
-  width: 340px;
-  max-width: calc(100% - 16px);
-  transform: translateX(-50%);
-  text-align: center;
+  width: 380px;
+  max-width: calc(100% - 32px);
+  transform: translate(-50%, -50%);
   background-color: var(--lavender);
   border: var(--border);
   border-radius: 8px 8px 0 0;
-  box-shadow: var(--shadow);
+  box-shadow: 10px 10px 0 var(--ink);
 }
 
-/* ===== xp taskbar ===== */
+.modal-body {
+  padding: var(--space-3);
+  text-align: center;
+}
+
+.modal-body ol {
+  margin: 0 0 var(--space-2);
+  padding-left: var(--space-3);
+  text-align: left;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+/*  xp taskbar (the footer)  */
 .taskbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
   display: flex;
   align-items: center;
-  gap: var(--space-2);
+  gap: var(--space-1);
+  min-height: var(--taskbar-height);
   padding: 4px var(--space-1);
   background-color: var(--ink);
   background-image: linear-gradient(var(--grape), var(--ink));
   border-top: 3px solid var(--blue);
 }
 
-.start-btn {
+.task-btn {
   padding: 4px var(--space-2);
   font-family: var(--heading-font);
-  font-size: var(--body);
+  font-size: var(--small);
   font-weight: bold;
-  font-style: italic;
   color: var(--ink);
-  background-color: var(--lime);
+  background-color: var(--lavender);
   background-image: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0));
   border: 2px solid var(--ink);
-  border-radius: 0 16px 16px 0;
+  border-radius: 8px;
   cursor: pointer;
 }
 
-/* ()-___-____ number display */
-.number-display {
+/* green xp "start" style for help */
+.help-btn {
+  font-size: var(--body);
+  font-style: italic;
+  background-color: var(--lime);
+  border-radius: 0 16px 16px 0;
+}
+
+.task-btn:hover {
+  background-color: var(--blue);
+}
+
+.task-btn:focus-visible,
+.taskbar .btn:focus-visible {
+  outline: 3px dashed var(--lime);
+  outline-offset: 2px;
+}
+
+/* submit + cookie banner share one spot on the right */
+.submit-area {
+  display: grid;
+  margin-left: auto;
+}
+
+.submit-area > * {
+  grid-area: 1 / 1;
+}
+
+.cookie-banner {
+  z-index: 2;
   display: flex;
   align-items: center;
-  gap: 4px;
-  font-weight: bold;
-  color: var(--lime);
-}
-
-.display-box {
-  padding: 2px 6px;
-  color: var(--ink);
+  gap: 6px;
+  padding: 4px var(--space-1);
   background-color: var(--white);
   border: 2px solid var(--ink);
-  letter-spacing: 2px;
+  border-radius: 8px;
 }
 
-.clock {
-  margin: 0 0 0 auto;
-  font-size: var(--small);
-  color: var(--blue);
-}
-
-/* ===== tiny footer ===== */
-.site-footer {
-  padding: 4px var(--space-1);
-  text-align: center;
-  font-size: var(--small);
-  color: var(--blue);
-  background-color: var(--ink);
-}
-
-.site-footer p {
+.cookie-banner p {
   margin: 0;
+  font-weight: bold;
 }
 
-/* ===== short screens ===== */
-@media (max-height: 860px) {
-  .desktop {
-    min-height: 860px;
-  }
+.small-btn {
+  padding: 2px var(--space-1);
+  font-size: var(--small);
 }
 
 /* ===== phones ===== */
@@ -616,95 +504,31 @@ input:focus {
   }
 
   .desktop {
-    min-height: 1250px;
-    padding: var(--space-2) var(--space-2) 240px;
+    padding: var(--space-3) var(--space-2);
   }
-
-  /* stack the forum */
-  .forum,
-  .post-row {
-    grid-template-columns: 1fr;
-  }
-
-  .post-author {
-    display: flex;
-    align-items: center;
-    gap: var(--space-2);
-    padding: var(--space-1) var(--space-2);
-    text-align: left;
-    border-right: 0;
-    border-bottom: 2px dashed var(--grape);
-  }
-
-  .post-author p {
-    margin: 0;
-  }
-
-  .avatar {
-    flex-shrink: 0;
-    width: 40px;
-    height: 40px;
-    font-size: 1.5rem;
-    line-height: 40px;
-  }
-
-  /* icons only in the toolbar */
-  .tool-label,
-  .browser-menu span:nth-child(n+4) {
-    display: none;
-  }
-
-  /* stack pop-ups down the screen, left and right */
-  #real-popup-1 { top: 380px; left: 8px; }
-  #fake-popup-1 { top: 430px; left: auto; right: 8px; }
-  #fake-popup-2 { top: 490px; left: 8px; }
-  #real-popup-2 { top: 550px; left: auto; right: 8px; }
-  #fake-popup-3 { top: 610px; right: auto; left: 8px; }
-  #fake-popup-4 { top: 670px; right: 8px; }
-  #real-popup-3 { top: 730px; right: auto; left: 8px; }
-  #fake-popup-5 { top: 790px; left: auto; right: 8px; }
-  #fake-popup-6 { top: 850px; left: 16px; }
 
   .popup-bubble {
     width: 210px;
     height: 210px;
   }
 
-  .cookie-banner {
-    right: var(--space-1);
-    width: 220px;
-  }
-
-  .taskbar {
-    gap: var(--space-1);
-  }
-
-  .start-btn {
+  .task-btn {
     padding: 4px var(--space-1);
   }
 
-  .display-box {
-    padding: 2px;
-    letter-spacing: 1px;
+  .help-btn {
+    font-size: var(--small);
   }
 
-  .clock {
+  /* just the cookie emoji on small screens */
+  .cookie-word {
     display: none;
   }
 }
 
-/* calm things down for people who prefer less motion */
+/* calm things down for people who prefer less movement */
 @media (prefers-reduced-motion: reduce) {
   .btn:active {
     transform: none;
-  }
-
-  .marquee p,
-  .new {
-    animation: none;
-  }
-
-  .marquee p {
-    padding-left: var(--space-2);
   }
 }

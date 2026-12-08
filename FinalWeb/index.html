@@ -12,31 +12,24 @@
 </head>
 <body>
 
-  <!-- dark header -->
+  <!-- header -->
   <header class="site-header">
     <h1>Phone Number Input!1!!1!</h1>
     <p class="tagline">&#9733; the #1 place to type ur phone number on the World Wide Web &#9733;</p>
     <p class="counter">You are visitor #000417</p>
   </header>
 
-  <!-- full-screen "desktop" that holds all the pop-ups -->
+  <!-- full screen -->
   <main id="desktop" class="desktop">
 
-    <!-- instructions -->
-    <section class="instructions" aria-labelledby="instructions-title">
-      <h2 id="instructions-title">Instructions</h2>
-      <div class="instructions-content">
-        <ol>
-          <li>Find the 3 <b>real</b> pop-ups titled &quot;Phone Num.&quot;</li>
-          <li>Type your number in them: 3, 3, then 4 digits.</li>
-          <li>Ignore the ads (they lie).</li>
-          <li>Check the taskbar, then submit!</li>
-        </ol>
-        <p class="small">Problems? Email the <a href="mailto:webmaster@example.com">webmaster</a>.</p>
-      </div>
+    <!-- welcome modal-->
+    <section class="welcome" aria-labelledby="welcome-title">
+      <h2 id="welcome-title">Welcome to my homepage!!</h2>
+      <p>Join my mailing list by entering ur phone number. Lost? Click <b>help</b> in the taskbar.</p>
+      <p class="small">best viewed in netscape navigator 4.0 at 800x600 - last updated 03/14/2001</p>
     </section>
 
-    <!-- ===== real pop-ups ===== -->
+    <!-- real pop-ups -->
     <section id="real-popup-1" class="popup popup-real hidden" aria-labelledby="real-title-1">
       <div class="popup-bar">
         <span>Part 1 of 3</span>
@@ -82,9 +75,9 @@
       </div>
     </section>
 
-    <!-- ===== fake pop-ups (ads) ===== -->
+    <!-- fake popups -->
 
-    <!-- fake 1: new iphone -->
+    <!--fake popup1: iphone-->
     <section id="fake-popup-1" class="popup popup-fake hidden" aria-labelledby="fake-title-1">
       <div class="popup-bar">
         <span>WINNER!!!</span>
@@ -102,7 +95,7 @@
       </div>
     </section>
 
-    <!-- fake 2: free money (headline upside down) -->
+   <!--fake popup2: free moneyyyy-->
     <section id="fake-popup-2" class="popup popup-fake hidden" aria-labelledby="fake-title-2">
       <div class="popup-bar">
         <span>$$$.exe</span>
@@ -120,16 +113,16 @@
       </div>
     </section>
 
-    <!-- fake 3: bail bonds -->
+    <!--fake popup3: bail bonds-->
     <section id="fake-popup-3" class="popup popup-fake hidden" aria-labelledby="fake-title-3">
       <div class="popup-bar">
         <span>Need Help??</span>
         <button type="button" class="popup-close" aria-label="Close">x</button>
       </div>
       <div class="popup-body">
-        <span class="badge badge-verified">&#10004; verified</span>
+        <span class="badge badge-verified">&#10004; verified!1!</span>
         <h2 id="fake-title-3" class="ad-title">BAIL BONDS</h2>
-        <p>Out in 1 hour or ur money back! Open 24/7.</p>
+        <p>Out in 1 hour or some of ur money back! Open 24/7.</p>
         <label for="fake-input-3">Your one phone call</label>
         <div class="popup-form">
           <input type="text" id="fake-input-3" inputmode="numeric" autocomplete="off">
@@ -138,17 +131,17 @@
       </div>
     </section>
 
-    <!-- fake 4: law firm -->
+    <!-- fake popup4: law firm -->
     <section id="fake-popup-4" class="popup popup-fake hidden" aria-labelledby="fake-title-4">
       <div class="popup-bar">
-        <span>Injured?</span>
+        <span>Injured by spoons?</span>
         <button type="button" class="popup-close" aria-label="Close">x</button>
       </div>
       <div class="popup-body">
         <span class="badge badge-limited">limited time!</span>
-        <h2 id="fake-title-4" class="ad-title"><span aria-hidden="true">&#9878;</span> Law Firm</h2>
-        <p>Dewey, Cheatem &amp; Howe. We get u PAID.</p>
-        <label for="fake-input-4">Phone # for free consult</label>
+        <h2 id="fake-title-4" class="ad-title"><span aria-hidden="true">&#9878;</span>BEST Law Firm</h2>
+        <p> Frank Azer. The strong leg. Getting you paid</p>
+        <label for="fake-input-4">Phone # for FREE consult</label>
         <div class="popup-form">
           <input type="text" id="fake-input-4" inputmode="numeric" autocomplete="off">
           <button type="button" id="fake-btn-4" class="btn" aria-label="Submit">&#10004;</button>
@@ -156,7 +149,7 @@
       </div>
     </section>
 
-    <!-- fake 5: newsletter -->
+    <!-- fake popup5: newsletter -->
     <section id="fake-popup-5" class="popup popup-fake hidden" aria-labelledby="fake-title-5">
       <div class="popup-bar">
         <span>Don&#39;t go!!</span>
@@ -174,8 +167,8 @@
       </div>
     </section>
 
-    <!-- fake 6: round "click here" bubble -->
-    <section id="fake-popup-6" class="popup popup-fake popup-bubble hidden" aria-labelledby="fake-title-6">
+    <!-- fake popup6: click here bubble -->
+    <section id="fake-popup-6" class="popup popup-fake hidden" aria-labelledby="fake-title-6">
       <div class="popup-bar">
         <button type="button" class="popup-close" aria-label="Close">x</button>
       </div>
@@ -189,50 +182,179 @@
         </div>
       </div>
     </section>
-
-    <!-- submit button (hidden under the cookie banner) -->
-    <button type="button" id="submit-btn" class="btn submit-btn" disabled>Submit #</button>
-
-    <!-- cookie banner -->
-    <section id="cookie-banner" class="cookie-banner" aria-labelledby="cookie-title">
-      <h2 id="cookie-title">Cookies? <span aria-hidden="true">&#127850;</span></h2>
-      <p class="small">This site uses cookies. The internet kind. Sorry.</p>
-      <div class="cookie-buttons">
-        <button type="button" id="cookie-accept" class="btn">YES</button>
-        <button type="button" id="cookie-reject" class="btn plain">NOPE</button>
+  <!-- fake popup7 extra-->
+    <section id="fake-popup-7" class="popup popup-fake hidden" aria-labelledby="fake-title-7">
+      <div class="popup-bar">
+        <span>System32.exe</span>
+        <button type="button" class="popup-close" aria-label="Close">x</button>
+      </div>
+      <div class="popup-body">
+        <span class="badge badge-limited">SO SECURE!</span>
+        <h2 id="fake-title-7" class="ad-title">VIRUS ALERT!!</h2>
+        <p>Ur computer has 47 virsues.. Get a free cleanup now!!</p>
+        <label for="fake-input-7">Phone # for free scrub</label>
+        <div class="popup-form">
+          <input type="text" id="fake-input-7" inputmode="numeric" autocomplete="off">
+          <button type="button" id="fake-btn-7" class="btn" aria-label="Submit">&#10004;</button>
+        </div>
+      </div>
+    </section>
+<!-- fake popup8 extra -->
+    <section id="fake-popup-8" class="popup popup-fake hidden" aria-labelledby="fake-title-8">
+      <div class="popup-bar">
+        <span>CStorage.exe</span>
+        <button type="button" class="popup-close" aria-label="Close">x</button>
+      </div>
+      <div class="popup-body">
+        <span class="badge badge-limited">Over Here!</span>
+        <h2 id="fake-title-8" class="ad-title">Special Offer!</h2>
+        <p>Need more storage? Get 1TB of space for 40 dollars a month! (or 1,000,000 emails a day)</p>
+        <label for="fake-input-8">Fill in phone # to get offer</label>
+        <div class="popup-form">
+          <input type="text" id="fake-input-8" inputmode="numeric" autocomplete="off">
+          <button type="button" id="fake-btn-8" class="btn" aria-label="Submit">&#10004;</button>
+        </div>
+      </div>
+    </section>
+<!-- fake popup9 extra -->
+    <section id="fake-popup-9" class="popup popup-fake hidden" aria-labelledby="fake-title-9">
+      <div class="popup-bar">
+        <span>HVACompany.exe</span>
+        <button type="button" class="popup-close" aria-label="Close">x</button>
+      </div>
+      <div class="popup-body">
+        <span class="badge badge-limited">Need HVAC?</span>
+        <h2 id="fake-title-9" class="ad-title">We do it!</h2>
+        <p>Well, David does it. Talk to him not me.</p>
+        <label for="fake-input-9">Fill in phone # to talk to David</label>
+        <div class="popup-form">
+          <input type="text" id="fake-input-9" inputmode="numeric" autocomplete="off">
+          <button type="button" id="fake-btn-9" class="btn" aria-label="Submit">&#10004;</button>
+        </div>
+      </div>
+    </section>
+<!-- fake popup10 -->
+      <section id="fake-popup-10" class="popup popup-fake hidden" aria-labelledby="fake-title-10">
+      <div class="popup-bar">
+        <span>NerdNation.exe</span>
+        <button type="button" class="popup-close" aria-label="Close">x</button>
+      </div>
+      <div class="popup-body">
+        <span class="badge badge-limited">Wow!</span>
+        <h2 id="fake-title-10" class="ad-title">Look here!</h2>
+        <p>Ha made u look nerd</p>
+        <label for="fake-input-10">Drop them digits</label>
+        <div class="popup-form">
+          <input type="text" id="fake-input-10" inputmode="numeric" autocomplete="off">
+          <button type="button" id="fake-btn-10" class="btn" aria-label="Submit">&#10004;</button>
+        </div>
+      </div>
+    </section>
+<!-- fake popup11 -->
+     <section id="fake-popup-11" class="popup popup-fake hidden" aria-labelledby="fake-title-11">
+      <div class="popup-bar">
+        <span>URGENT.exe</span>
+        <button type="button" class="popup-close" aria-label="Close">x</button>
+      </div>
+      <div class="popup-body">
+        <span class="badge badge-limited">URGENT</span>
+        <h2 id="fake-title-11" class="ad-title">NUMBERS NEEDED</h2>
+        <p>My son needs a date to prom, prospective suitors wanted.</p>
+        <label for="fake-input-11">PHONE NUMBER HERE</label>
+        <div class="popup-form">
+          <input type="text" id="fake-input-11" inputmode="numeric" autocomplete="off">
+          <button type="button" id="fake-btn-11" class="btn" aria-label="Submit">&#10004;</button>
+        </div>
+      </div>
+    </section>
+     <!-- fake popup12 -->
+     <section id="fake-popup-12" class="popup popup-fake hidden" aria-labelledby="fake-title-12">
+      <div class="popup-bar">
+        <span>PenPals.exe</span>
+        <button type="button" class="popup-close" aria-label="Close">x</button>
+      </div>
+      <div class="popup-body">
+        <span class="badge badge-limited">Need friends?</span>
+        <h2 id="fake-title-12" class="ad-title">Pen Pals here!</h2>
+        <p>No signup required! free friends! </p>
+        <label for="fake-input-12">Phone # here!1!</label>
+        <div class="popup-form">
+          <input type="text" id="fake-input-12" inputmode="numeric" autocomplete="off">
+          <button type="button" id="fake-btn-12" class="btn" aria-label="Submit">&#10004;</button>
+        </div>
       </div>
     </section>
 
-    <!-- thank you message -->
-    <div id="alert-box" class="alert-box hidden" role="alertdialog" aria-labelledby="alert-title" aria-describedby="alert-message">
-      <div class="popup-bar">
-        <span id="alert-title">Message</span>
-      </div>
-      <div class="popup-body">
-        <p id="alert-message">Thanks for signing up for 1,000,000 emails a day!</p>
-        <button type="button" id="alert-ok" class="btn">OK</button>
-      </div>
-    </div>
-
-    <!-- xp taskbar -->
-    <div class="taskbar">
-      <button type="button" class="start-btn">start</button>
-      <div id="number-display" class="number-display" aria-live="polite">
-        <span class="sr-only">Your number so far:</span>
-        <span aria-hidden="true">(</span><span id="display-part-1" class="display-box">___</span><span aria-hidden="true">)</span>
-        <span aria-hidden="true">-</span>
-        <span id="display-part-2" class="display-box">___</span>
-        <span aria-hidden="true">-</span>
-        <span id="display-part-3" class="display-box">____</span>
-      </div>
-      <p class="clock">11:16 PM</p>
-    </div>
-
   </main>
 
-  <!-- tiny footer -->
-  <footer class="site-footer">
-    <p>best viewed in netscape navigator 4.0 at 800x600 - last updated 03/14/2001</p>
+<div id="intro-modal" class="modal" role="dialog" aria-labelledby="intro-title">
+  <div class="popup-bar"><span>Welcome.exe</span></div>
+  <div class="modal-body">
+    <h2 id="intro-title">Welcome!</h2>
+    <p>Join my super awesome mailing list by entering ur phone number. Lost? Click <b>help</b> in the taskbar.</p>
+    <button type="button" id="intro-start" class="btn">OK</button>  </div>
+</div>
+<!-- help modal-->
+<div id="help-modal" class="modal hidden" role="dialog" aria-labelledby="help-title">
+  <div class="popup-bar"><span>Help.txt</span></div>
+  <div class="modal-body">
+    <h2 id="help-title">Help</h2>
+     <ol>
+        <li>Find the 3 <b>real</b> pop-ups titled &quot;Phone Num.&quot;</li>
+        <li>Type ur number in them: 3, 3, then 4 digits.</li>
+        <li>Ignore the ads (they lie).</li>
+        <li>Too many pop-ups? Hit <b>clear</b> in the taskbar.</li>
+        <li>Deal with the cookies, then hit <b>submit</b>.</li>
+      </ol>
+      <p class="small">This site is a joke. I will not call you. I will not spam you. I will not sell your number. Or will I. Guess theres only one way to find out.</p>
+    <button type="button" id="help-close" class="btn">Got it</button>
+  </div>
+</div>
+
+ <!-- is this ur number? -->
+  <div id="confirm-modal" class="modal hidden" role="dialog" aria-labelledby="confirm-title" aria-describedby="confirm-text">
+    <div class="popup-bar"><span>Confirm.exe</span></div>
+    <div class="modal-body">
+      <h2 id="confirm-title">Wait!!</h2>
+      <p id="confirm-text">Is this the correct number?</p>
+      <div class="modal-buttons">
+        <button type="button" id="confirm-yes" class="btn">YES</button>
+        <button type="button" id="confirm-no" class="btn plain">NO</button>
+      </div>
+    </div>
+  </div>
+
+ <!-- finished -->
+  <div id="done-modal" class="modal hidden" role="dialog" aria-labelledby="done-title">
+    <div class="popup-bar"><span>Success.exe</span></div>
+    <div class="modal-body">
+      <h2 id="done-title">Success!</h2>
+      <p id="done-message">Ur number is submitted!</p>
+      <button type="button" id="done-restart" class="btn">Do it again</button>
+    </div>
+  </div>
+  
+  <!-- message box -->
+  <div id="alert-box" class="modal hidden" role="alertdialog" aria-labelledby="alert-title" aria-describedby="alert-message">
+    <div class="popup-bar"><span id="alert-title">Message</span></div>
+    <div class="modal-body">
+      <p id="alert-message">Thanks for signing up for 1,000,000 emails a day!</p>
+      <button type="button" id="alert-ok" class="btn">OK</button>
+    </div>
+  </div>
+
+  <!-- taskbar = footer -->
+  <footer id="taskbar" class="taskbar">
+    <button type="button" id="help-btn" class="task-btn help-btn">? help</button>
+    <button type="button" id="clear-btn" class="task-btn">clear pop-ups</button>
+    <div class="submit-area">
+      <button type="button" id="submit-btn" class="btn" disabled>Submit #</button>
+      <section id="cookie-banner" class="cookie-banner" aria-label="Cookie notice">
+        <p><span aria-hidden="true">&#127850;</span> <span class="cookie-word">Cookies?</span></p>
+        <button type="button" id="cookie-accept" class="btn small-btn">YES</button>
+        <button type="button" id="cookie-reject" class="btn plain small-btn">NOPE</button>
+      </section>
+    </div>
   </footer>
 
 </body>
